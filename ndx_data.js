@@ -1,1 +1,1 @@
-window.NDX_DATA = {"symbol": "^NDX", "name": "纳斯达克100指数 (NDX100)", "highValue": 30408.5, "highDate": "2026-07-01", "latestValue": 27528.26, "latestDate": "2026-12-22", "updatedAtEpoch": 1797986987, "source": "Stooq / Yahoo Finance · NDX100 (^NDX) 每日收盘"};
+window.NDX_DATA = {"symbol": "^NDX", "name": "纳斯达克100指数 (NDX100)", "highValue": 30408.5, "highDate": "2026-07-01", "latestValue": 27865.04, "latestDate": "2026-12-23", "updatedAtEpoch": 1798073864, "source": "Stooq / Yahoo Finance · NDX100 (^NDX) 每日收盘"};
